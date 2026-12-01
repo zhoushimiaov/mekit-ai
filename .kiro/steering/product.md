@@ -1,6 +1,6 @@
 # Product — mekit AI
 
-> 2026-12-01 为 Kiroween 2026 新建的应用（一句话需求 → 可下单的铝型材结构）。引擎复用自 zhoushimiaov/alu-extrusion-configurator（MIT，见 README 披露节）。
+> 2026-12-01 新建的应用（一句话需求 → 可下单的铝型材结构）。引擎复用自 zhoushimiaov/alu-extrusion-configurator（MIT，见 README 组件来源一节）。
 
 ## 产品愿景
 

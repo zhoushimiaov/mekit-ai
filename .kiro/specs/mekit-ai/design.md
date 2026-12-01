@@ -90,4 +90,4 @@
 - 一句话：Describe what you need in one sentence; mekit AI generates a parametric aluminum-extrusion structure with a 3D preview and a real bill of materials — parts, weight, and a reference price — and lets you refine it in plain language.
 - 场景：小店主、展陈搭建者、家居用户需要定制架子却不会 CAD 与参数化配置；mekit AI 把门槛从“懂零件”降到“说得出需求”。
 - Kiro 使用：spec-driven 开发（.kiro/specs/mekit-ai 三件套 + steering），test-on-save hook。
-- 复用披露：铝型材引擎复用自 zhoushimiaov/alu-extrusion-configurator（MIT，2026-09-15 创建）；AI 直连层模式源自本团队的 Kiroween 作品 interior-design-deco-switch；本应用为 2026-12-01 至 12-04 为 Kiroween 新建。
+- 组件来源：铝型材引擎复用自 zhoushimiaov/alu-extrusion-configurator（MIT，2026-09-15 创建）；AI 直连层模式源自同一作者的早期作品 interior-design-deco-switch；本应用 2026-12-01 新建。

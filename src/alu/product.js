@@ -1,5 +1,5 @@
 // Vendored from zhoushimiaov/alu-extrusion-configurator (MIT), synced 2026-12-01 (for mekit-ai).
-// Read-only reference copy for the mekit-ai Kiroween app: do not edit the
+// Read-only reference copy for the mekit-ai app: do not edit the
 // upstream repo from here. If upstream changes, re-copy and keep this header.
 // Only the relative import of config/product.js was adjusted (it lives here now).
 // 产品配置唯一来源：改这里即可扩展默认值、限制、型材、层板、配色与示例价格
