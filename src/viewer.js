@@ -11,7 +11,7 @@ export function createViewer (container) {
   container.appendChild(renderer.domElement)
 
   const scene = new THREE.Scene()
-  scene.background = new THREE.Color('#eef0f2')
+  scene.background = new THREE.Color('#f4f6f7')
 
   const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 100)
   camera.position.set(2.5, 2, 4)
@@ -37,13 +37,13 @@ export function createViewer (container) {
 
   const ground = new THREE.Mesh(
     new THREE.PlaneGeometry(30, 30),
-    new THREE.MeshStandardMaterial({ color: '#e2e6e9', roughness: 1, metalness: 0 })
+    new THREE.MeshStandardMaterial({ color: '#e8ebee', roughness: 1, metalness: 0 })
   )
   ground.rotation.x = -Math.PI / 2
   ground.receiveShadow = true
   scene.add(ground)
 
-  const grid = new THREE.GridHelper(10, 20, '#c8ced4', '#d8dde1')
+  const grid = new THREE.GridHelper(10, 20, '#d3d9de', '#e2e6e9')
   grid.position.y = 0.001
   scene.add(grid)
 
@@ -79,7 +79,7 @@ export function createViewer (container) {
     scene.add(built.group)
     const { W, H } = built.bounds
     const size = Math.max(W, H)
-    const distance = size * 2.2
+    const distance = size * 1.9
     const dir = new THREE.Vector3(W * 0.9, H * 0.9, size * 1.6).normalize()
     controls.target.set(0, H / 2, 0)
     camera.position.copy(controls.target).addScaledVector(dir, distance)

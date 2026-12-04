@@ -6,69 +6,70 @@
 <title>mekit AI — 一句话，生成能下单的铝型材结构</title>
 </head>
 <body>
-<header class="site-header">
-  <div class="header-inner">
-    <h1>mekit AI</h1>
-    <p>一句话需求 → 可下单的铝型材结构：3D 预览 + 真实料单 + 大白话追改。</p>
-  </div>
-</header>
-
-<main class="layout">
+<div class="layout">
   <section class="stage">
-    <div id="view" aria-label="3D 结构预览：拖动旋转，滚轮缩放"></div>
-    <div id="dims-bar" aria-live="polite">宽 — × 高 — × 深 —</div>
+    <div class="brand-overlay">
+      <div class="brand">
+        <span class="brand-name">mekit AI</span>
+        <span class="brand-sub">一句话铝型材结构生成</span>
+        <span class="brand-note">参考估价 · 承重为估算值</span>
+      </div>
+    </div>
+    <div id="view" aria-label="3D 结构预览：拖动旋转，滚轮缩放 · 3D preview: drag to rotate, scroll to zoom"></div>
+    <div id="dims-bar" aria-live="polite">W — m × H — m × D — m</div>
   </section>
 
   <aside class="sidebar">
+    <div class="panel-head">
+      <h1>一句话生成结构<span class="en">Generate from one sentence</span></h1>
+      <p class="panel-lead">一句话需求 → 可下单的铝型材结构：3D 预览 + 真实料单 + 大白话追改。<span class="en">One sentence in, a buildable aluminium structure out — 3D preview, real parts list, plain-language tweaks.</span></p>
+    </div>
+
     <section class="panel">
-      <h2>一句话生成结构</h2>
-      <label class="field-label" for="prompt">你的需求</label>
-      <input id="prompt" type="text" placeholder="咖啡馆靠墙书架，3 米宽，高 2 米，黑色" autocomplete="off">
+      <label class="field-label" for="prompt">你的需求<span class="en">Your brief</span></label>
+      <input id="prompt" type="text" placeholder="咖啡馆靠墙书架，3 米宽，高 2 米，黑色 · café bookshelf, 3 m wide, black" autocomplete="off">
       <div id="preset-chips" class="chips"></div>
-      <button id="rule-generate" class="btn btn-primary" type="button">规则引擎生成</button>
-      <label class="field-label" for="or-key">OpenRouter key</label>
-      <input id="or-key" type="password" placeholder="只存本机浏览器，不填也能用规则引擎" autocomplete="off">
-      <label class="field-label" for="or-model">模型</label>
+      <button id="rule-generate" class="btn btn-primary" type="button"><span class="btn-cn">规则引擎生成</span><span class="btn-en">Generate with rules</span></button>
+      <label class="field-label" for="or-key">OpenRouter key<span class="en">Your API key</span></label>
+      <input id="or-key" type="password" placeholder="不填也能用规则引擎 · optional — rules work without it" autocomplete="off">
+      <label class="field-label" for="or-model">模型<span class="en">Model</span></label>
       <input id="or-model" type="text" placeholder="openai/gpt-4o-mini" autocomplete="off">
-      <button id="ai-generate" class="btn btn-primary" type="button">AI 生成</button>
-      <p class="hint">key 只存 localStorage，不会上传到任何服务器；不填 key 时 AI 生成会用规则兜底。模型返回先校验再上屏，校验不过就切回规则方案。</p>
+      <button id="ai-generate" class="btn btn-primary btn-accent" type="button"><span class="btn-cn">AI 生成</span><span class="btn-en">Generate with AI</span></button>
+      <p class="hint">key 只存 localStorage，不会上传到任何服务器；不填 key 时 AI 生成会用规则兜底。模型返回先校验再上屏，校验不过就切回规则方案。<span class="en">Your key stays in localStorage and is never uploaded. Without a key, AI generation falls back to rules. Every model reply is validated before it reaches the 3D view.</span></p>
     </section>
 
     <section class="panel">
-      <h2>大白话追改</h2>
-      <label class="field-label" for="refine-input">怎么改</label>
-      <input id="refine-input" type="text" placeholder="再高点 / 便宜点 / 承重再大点" autocomplete="off">
-      <button id="refine-go" class="btn" type="button">按这句话改</button>
+      <h2>大白话追改<span class="en">Tweak in plain words</span></h2>
+      <label class="field-label" for="refine-input">怎么改<span class="en">How to change it</span></label>
+      <input id="refine-input" type="text" placeholder="再高点 / 便宜点 / 承重再大点 · taller / cheaper / stronger" autocomplete="off">
+      <button id="refine-go" class="btn" type="button"><span class="btn-cn">按这句话改</span><span class="btn-en">Apply this tweak</span></button>
       <div class="chips">
-        <button class="chip" type="button" data-refine="再高点">再高点</button>
-        <button class="chip" type="button" data-refine="便宜点">便宜点</button>
-        <button class="chip" type="button" data-refine="承重再大点">承重再大点</button>
+        <button class="chip" type="button" data-refine="再高点"><span class="chip-cn">再高点</span><span class="chip-en">Taller</span></button>
+        <button class="chip" type="button" data-refine="便宜点"><span class="chip-cn">便宜点</span><span class="chip-en">Cheaper</span></button>
+        <button class="chip" type="button" data-refine="承重再大点"><span class="chip-cn">承重再大点</span><span class="chip-en">Stronger</span></button>
       </div>
-      <p class="hint">追改离线也能用（规则改法），不用等 AI。</p>
+      <p class="hint">追改离线也能用（规则改法），不用等 AI。<span class="en">Tweaks work offline too — no AI needed.</span></p>
     </section>
 
     <section class="panel">
-      <h2>料单</h2>
+      <h2>料单<span class="en">Bill of materials</span></h2>
       <p id="bom-name" class="bom-name">—</p>
-      <p id="bom-meta" class="bom-meta">—</p>
+      <div id="bom-meta" class="bom-meta">—</div>
       <div id="bom-lines" class="bom-lines"></div>
-      <button id="copy-bom" class="btn" type="button">复制料单</button>
-      <p class="hint">估价是参考估价，不是真实报价；承重为估算值，下单前请按实际用途复核。</p>
+      <button id="copy-bom" class="btn btn-primary" type="button"><span class="btn-cn">复制料单</span><span class="btn-en">Copy BOM</span></button>
+      <p class="hint">估价是参考估价，不是真实报价；承重为估算值，下单前请按实际用途复核。<span class="en">Prices are reference estimates, not quotes; load figures are estimates — verify before ordering.</span></p>
     </section>
 
     <section class="panel status-panel">
-      <h2>状态</h2>
-      <p id="status" aria-live="polite">正在加载示例方案……</p>
-      <button id="revert" class="btn" type="button" disabled>换回上一个方案</button>
+      <h2>状态<span class="en">Status</span></h2>
+      <p id="status" aria-live="polite">正在加载示例方案……<span class="en">Loading the example…</span></p>
+      <button id="revert" class="btn" type="button" disabled><span class="btn-cn">换回上一个方案</span><span class="btn-en">Back to previous</span></button>
     </section>
-  </aside>
-</main>
 
-<footer class="site-footer">
-  <p>3D 结构引擎源自 alu-extrusion-configurator（MIT）；AI 层模式源自 deco-switch。纯静态站，无后端。</p>
-</footer>
+    <p class="panel-disclaimer">3D 结构引擎源自 alu-extrusion-configurator（MIT）；AI 层模式源自 deco-switch。纯静态站，无后端。<span class="en">3D engine from alu-extrusion-configurator (MIT); AI layer pattern from deco-switch. Static site, no backend.</span></p>
+  </aside>
+</div>
 
 <script type="module" src="/src/main.js"></script>
 </body>
 </html>
-
