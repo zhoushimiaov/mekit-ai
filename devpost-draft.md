@@ -59,3 +59,4 @@ Cut lists and supplier-ready drawings, saved user structures, and a shareable li
 3. 截图 2–3 张（生成一次 + 追改一次 + 料单）。
 4. Devpost 草稿改名并替换全部字段（标题、描述、仓库链接、线上体验链接、视频链接、Kiro 使用说明），确认复用披露已写进投稿描述。
 5. 12-05 06:00 前提交，提交后确认状态为已交、不是草稿。
+

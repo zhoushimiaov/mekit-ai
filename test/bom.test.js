@@ -95,3 +95,4 @@ test('bayWidthForLoad inverts estimateCapacityKg', () => {
   assert.ok(estimateCapacityKg({ series: '2040', bayWidth: bayWidthForLoad(200, '2040') }) >= 200)
   assert.equal(bayWidthForLoad(10, '2040'), 1.2) // 要求很低时不收窄到 1.2 以上
 })
+

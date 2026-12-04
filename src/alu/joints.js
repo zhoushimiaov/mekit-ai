@@ -19,3 +19,4 @@ export function makeSocketBoltGeo(){
   const geo=mergeGeometries([head,floor]);head.dispose();floor.dispose();geo.userData.socketRecess=true;return geo;
 }
 export function makeWasherGeo(){const s=new THREE.Shape();s.absarc(0,0,.005,0,Math.PI*2,false);const h=new THREE.Path();h.absarc(0,0,.0022,0,Math.PI*2,true);s.holes.push(h);return new THREE.ExtrudeGeometry(s,{depth:.0008,bevelEnabled:false,curveSegments:12});}
+

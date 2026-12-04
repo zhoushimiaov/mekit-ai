@@ -118,3 +118,4 @@ export function normalizeConfig(cfg = {}) {
     safeWidth(Array.isArray(source.bayWidths) ? source.bayWidths[i] : DEFAULT_BAY_WIDTH));
   return c;
 }
+

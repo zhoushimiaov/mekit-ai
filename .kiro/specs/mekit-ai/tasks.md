@@ -24,3 +24,4 @@
 - [TODO] 录 60–90 秒演示（主链路 + 一次追改 + 复制料单）
 - [TODO] Devpost 草稿更新：标题/简介/仓库链接/演示链接/视频（design.md 末尾有草稿）
 - [TODO] GitHub 建仓 + 推送 + Pages（由主 agent 接手，不在本仓库内做）
+

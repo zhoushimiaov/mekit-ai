@@ -160,3 +160,4 @@ export function bomToText(bom) {
   }
   return lines.join('\n')
 }
+

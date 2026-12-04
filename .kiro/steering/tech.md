@@ -18,3 +18,4 @@
 - 尺寸一律米；颜色只用 `silver | black | champagne`；型材只用 `2020 | 2040`；层板只用 `rib | acrylic | none`。
 - 估价一律标“参考估价，不是真实报价”；承重一律标“估算承重（参考）”。
 - 命名：`StructureSpec` / `parsePrompt` / `applyRefine` / `buildBom` / `generateSpec` / `createViewer` / `validateSpec`；任务状态用 [TODO] / [IN_PROGRESS] / [DONE]。
+

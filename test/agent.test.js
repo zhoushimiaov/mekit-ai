@@ -220,3 +220,4 @@ test('errorText covers every failure code', () => {
   assert.match(errorText('HTTP_429'), /HTTP 429/)
   assert.match(errorText('SOMETHING_ELSE'), /已用规则方案兜底/)
 })
+

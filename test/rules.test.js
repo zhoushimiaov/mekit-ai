@@ -126,3 +126,4 @@ test('applyRefine with no matching direction leaves spec unchanged', () => {
   assert.deepEqual(changes, [])
   assert.deepEqual(spec, base)
 })
+

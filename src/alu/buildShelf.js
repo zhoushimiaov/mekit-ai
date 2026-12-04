@@ -495,3 +495,4 @@ export function buildShelf(config, withProps = true) {
   return { group, dispose, stats, groups, bounds: { W, H, D: DEPTH, nodeTarget: new THREE.Vector3(x0 + .016, .02 + Math.max(0, decks.findIndex((d,k)=>k>0 && d!=='none')) * LEVEL_PITCH, zPost) }, config: cfg };
 }
 
+

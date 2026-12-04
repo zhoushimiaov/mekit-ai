@@ -140,3 +140,4 @@ export function disposeMaterialCache() {
 
 /** Saw-cut face, independent of anodized color. */
 export function getCutMaterial(){return new THREE.MeshStandardMaterial({color:0xd4d8dc,roughness:.64,metalness:.82});}
+

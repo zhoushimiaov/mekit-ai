@@ -40,3 +40,4 @@
 - `viewer.js` 只消费 StructureSpec（经 specToEngineConfig 转引擎配置），不解析自然语言。
 - `bom.js` 只消费 StructureSpec + computeShelfStats，不碰 DOM。
 - `main.js` 是唯一碰 DOM 的模块，负责把四方接起来。
+

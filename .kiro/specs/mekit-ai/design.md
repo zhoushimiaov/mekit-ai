@@ -91,3 +91,4 @@
 - 场景：小店主、展陈搭建者、家居用户需要定制架子却不会 CAD 与参数化配置；mekit AI 把门槛从“懂零件”降到“说得出需求”。
 - Kiro 使用：spec-driven 开发（.kiro/specs/mekit-ai 三件套 + steering），test-on-save hook。
 - 组件来源：铝型材引擎复用自 zhoushimiaov/alu-extrusion-configurator（MIT，2026-09-15 创建）；AI 直连层模式源自同一作者的早期作品 interior-design-deco-switch；本应用 2026-12-01 新建。
+

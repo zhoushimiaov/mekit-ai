@@ -51,3 +51,4 @@ test('computeShelfStats is pure and returns finite numbers', () => {
   assert.ok(Array.isArray(stats.cutList) && stats.cutList.length > 0)
   assert.ok(Array.isArray(stats.hardware) && stats.hardware.length > 0)
 })
+

@@ -104,3 +104,4 @@ export function createViewer (container) {
 
   return { apply, dispose }
 }
+

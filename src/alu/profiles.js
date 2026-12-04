@@ -157,3 +157,4 @@ export function extrudeAlongX(shape, length, curveSegments = 10) {
   geo.rotateY(Math.PI / 2);
   return geo;
 }
+

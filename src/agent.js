@@ -156,3 +156,4 @@ export async function generateSpec (prompt, opts = {}) {
   }
   return { ok: true, spec: parsed.spec }
 }
+

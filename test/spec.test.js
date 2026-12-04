@@ -103,3 +103,4 @@ test('specToEngineConfig workbench top-deck rule', () => {
   assert.deepEqual(shelf.decks, ['acrylic', 'acrylic', 'acrylic'])
   assert.deepEqual(shelf.bayWidths, [0.6, 0.6])
 })
+

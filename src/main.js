@@ -215,3 +215,4 @@ copyBomBtn.addEventListener('click', async () => {
 
 // First paint: the cafe bookshelf example, so the 3D view is never empty.
 applySpec(parsePrompt(PRESET_PROMPTS[0]), '（示例）')
+
